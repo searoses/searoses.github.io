@@ -24,6 +24,31 @@ nav {
     margin-top: 2rem;
 }
 
+.sections {
+    margin-top: 3rem;
+}
+
+.section {
+    display: block;
+    padding: 1.5rem 0;
+    border-top: 1px solid #ccc;
+
+    color: inherit;
+    text-decoration: none;
+}
+
+.section:last-child {
+    border-bottom: 1px solid #ccc;
+}
+
+.section h2 {
+    margin: 0;
+}
+
+.section p {
+    margin: 0.5rem 0 0;
+}
+
 nav a {
     margin-right: 1.5rem;
 }
